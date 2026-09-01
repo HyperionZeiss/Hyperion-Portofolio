@@ -30,17 +30,14 @@ export default function About() {
             бодит хэрэглээнд ойр шийдлүүд бүтээхийг зорьдог.
           </>
         ),
-        'Би цэвэр, ойлгомжтой, найдвартай ажилладаг код бичихийг эрхэмлэдэг. Дизайн, хэрэглэгчийн туршлага, performance гурвыг хамтад нь бодож хөгжүүлэхийг хичээдэг.',
         (
           <>
-            Код бичээгүй үедээ блог бичих, унших, мөн <span className="text-violet-700">photography</span> зэрэг бүтээлч
-            зүйлсээр өөрийгөө хөгжүүлэх дуртай.
+          Өмнө нь 5 жилийн турш vector graphic design чиглэлээр ажилласан туршлагадаа суурилан UI/UX талдаа <span className="text-violet-700">Figma, AdobeXD, Adobe illustrator</span> зэрэг программыг ахисан түвшинд эзэмшиж чадсан.
           </>
-        ),
+        ),  
         (
           <>
-            Өмнө нь 5 жилийн турш vector graphic design чиглэлээр ажилласан. Мөн{' '}
-            <span className="text-violet-700">UI/UX</span> design-ийн туршлагатай.
+          Би цэвэр, ойлгомжтой, найдвартай ажилладаг код бичихийг эрхэмлэдэг. Дизайн, хэрэглэгчийн туршлага, performance гурвыг хамтад нь бодож хөгжүүлэхийг хичээдэг.
           </>
         ),
         'Өөрийн үзэл бодол, итгэл үнэмшлийг шинэ өнцгөөс харах боломж олгодог сорилтуудад дуртай.',
@@ -66,17 +63,15 @@ export default function About() {
             <span className="text-violet-700">MongoDB</span>, and <span className="text-violet-700">Redis</span>.
           </>
         ),
-        'I care about clear, maintainable code that works well in real products. I like connecting design, user experience, and performance instead of treating them as separate pieces.',
         (
           <>
-            When I&apos;m not coding, I am writing blogs, reading, or picking up some new hands-on art project like{' '}
-            <span className="text-violet-700">photography</span>.
+             Based on my previous 5 years of experience in vector graphic design, I have advanced proficiency in UI/UX programs such as{' '}
+            <span className="text-violet-700">Figma, AdobeXD, Adobe illustrator</span>.
           </>
         ),
         (
           <>
-            Previously worked in vector graphic design for 5 years. Extensive{' '}
-            <span className="text-violet-700">UI/UX</span> experience.
+          'I care about clear, maintainable code that works well in real products. I like connecting design, user experience, and performance instead of treating them as separate pieces.'
           </>
         ),
         'I like to have my perspective and belief systems challenged so that I see the world through new eyes.',
@@ -115,7 +110,7 @@ export default function About() {
               enableMobileTilt={true}
               mobileTiltSensitivity={7}
               name="Gan-Erdene G."
-              title="Full Stack Developer"
+              title="Full Stack Developer UI/UX Designer"
               handle="hyperion"
               status="Available"
               contactText="Contact"
